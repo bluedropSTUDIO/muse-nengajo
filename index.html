@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>動く年賀状の作り方｜ママのためのMUSE勉強会</title>
+<meta name="description" content="いつもの写真を1枚選んで、AIの「MUSE」に言葉で頼むだけ。動く年賀状の作り方と、1/23(土)の勉強会のご案内です。">
+<meta property="og:title" content="その年賀状、AIで動かしました。">
+<meta property="og:description" content="動く年賀状の作り方と、1/23(土)「ママのためのMUSE勉強会」のご案内">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bluedropstudio.github.io/muse-nengajo/">
+<meta property="og:image" content="https://bluedropstudio.github.io/muse-nengajo/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@700&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#fff9f1; --paper:#ffffff; --pink-pale:#fdeceb; --pink:#f3b8bd; --pink-deep:#de8390;
+  --red:#c23f49; --red-dark:#a5313b; --ink:#4b3434; --sub:#74595a; --gold:#d9a441; --leaf:#6f9a80;
+}
+*{box-sizing:border-box}
+p,li,h2,h3,dd,blockquote{word-break:auto-phrase;text-wrap:pretty}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;font-weight:500;font-size:17px;line-height:1.85;padding-bottom:84px}
+h1,h2,h3,p,ol,ul,dl,dd,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+.nb{display:inline-block}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 22px}
+.narrow{max-width:720px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+h1,h2,h3,.num,.card text,.ticket .big{font-family:"Kaisei Decol","Hiragino Mincho ProN",serif;font-weight:700!important}
+
+/* 最初の画面 */
+.hero{background:linear-gradient(180deg,var(--pink-pale),var(--cream));padding:44px 0 56px;overflow:hidden}
+.hero .wrap{display:grid;gap:34px}
+h1{font-weight:900;font-size:clamp(29px,8.8vw,56px);line-height:1.35}
+h1 em{font-style:normal;color:var(--red)}
+.lead{margin-top:18px}
+.btns{display:flex;flex-direction:column;gap:12px;margin-top:26px}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:17px;line-height:1.4;padding:16px 24px;border-radius:999px;border:2px solid var(--red)}
+.btn.main{background:var(--red);color:#fff}
+.btn.main:hover{background:var(--red-dark);border-color:var(--red-dark)}
+.btn.sub{background:var(--paper);color:var(--red)}
+.btn.sub:hover{background:var(--pink-pale)}
+
+/* 年賀状の見本 */
+.sample{justify-self:center;width:min(100%,330px)}
+.card{position:relative;aspect-ratio:3/4;border-radius:26px;overflow:hidden;border:9px solid #fff;box-shadow:0 14px 34px rgba(165,49,59,.17);background:#ffe3df}
+.card svg,.card img,.card video{display:block;width:100%;height:100%;object-fit:cover}
+.temp{position:absolute;right:10px;bottom:10px;background:rgba(75,52,52,.82);color:#fff;font-size:13px;line-height:1.3;padding:5px 11px;border-radius:999px}
+.card.tall{aspect-ratio:9/16}
+.hero .sample{position:relative;width:min(100%,331px);padding-left:52px;padding-bottom:26px}
+.before{position:absolute;left:0;bottom:0;width:126px;background:#fff;padding:7px 7px 6px;border-radius:12px;transform:rotate(-5deg);box-shadow:0 8px 20px rgba(75,52,52,.24);text-align:center}
+.before img{display:block;width:100%;height:auto;border-radius:7px}
+.before span{display:block;margin-top:5px;font-size:14px;font-weight:700;line-height:1.35}
+
+section{padding:62px 0}
+h2{font-weight:900;font-size:clamp(26px,6.9vw,36px);line-height:1.45;text-align:center}
+.sec-lead{margin-top:14px;text-align:center}
+
+/* 作り方 */
+.steps{margin-top:36px;display:grid;gap:22px}
+.step{background:var(--paper);border-radius:26px;padding:28px 22px 26px}
+.step h3{display:flex;align-items:center;gap:13px;font-weight:900;font-size:21px;line-height:1.45}
+.num{flex:none;width:42px;height:42px;border-radius:50%;background:var(--pink);color:var(--ink);display:grid;place-items:center;font-size:21px;line-height:1}
+.step p{margin-top:12px}
+.ask{margin-top:16px;background:var(--pink-pale);border-radius:20px 20px 20px 5px;padding:18px}
+.ask blockquote{font-weight:700;line-height:1.8}
+.copy{margin-top:13px;font:inherit;font-size:15px;font-weight:700;color:var(--red);background:#fff;border:2px solid var(--pink-deep);border-radius:999px;padding:9px 20px;min-height:44px;cursor:pointer}
+.copy:hover{background:var(--cream)}
+.tip{font-size:16px;color:var(--sub)}
+.step .after{margin-top:4px}
+.step .tip-title{margin-top:18px;font-size:16px;font-weight:700}
+.tips{margin-top:6px;display:grid;gap:6px;font-size:16px;line-height:1.7;color:var(--sub)}
+.tips li{position:relative;padding-left:20px}
+.tips li::before{content:"";position:absolute;left:3px;top:.66em;width:8px;height:8px;border-radius:50%;background:var(--pink-deep)}
+
+/* 準備・お子さんの絵 */
+.ready{background:var(--paper)}
+.ready .btns{justify-content:center}
+.prep{counter-reset:p;margin-top:24px;display:grid;gap:13px}
+.prep li{counter-increment:p;position:relative;padding-left:44px}
+.prep li::before{content:counter(p);position:absolute;left:0;top:1px;width:30px;height:30px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font-weight:700;font-size:16px;line-height:1}
+.ready .note{text-align:center}
+.kid{background:linear-gradient(180deg,var(--cream),#eef6f0 18%,#eef6f0)}
+.kid .sample{margin:32px auto 0;width:min(100%,430px)}
+.card.wide{aspect-ratio:4/3;background:#fffefa}
+
+/* 確認 */
+.check{background:var(--paper)}
+.check ul{margin-top:28px;display:grid;gap:15px}
+.check li{position:relative;padding-left:40px}
+.check li::before{content:"";position:absolute;left:0;top:3px;width:25px;height:25px;border-radius:8px;background:var(--leaf)}
+.check li::after{content:"";position:absolute;left:9px;top:7px;width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(42deg)}
+
+/* ほかにも */
+.more ul{margin-top:30px;display:grid;gap:13px}
+.more li{background:var(--paper);border-radius:18px;padding:16px 20px;font-weight:700;line-height:1.65}
+
+/* 勉強会 */
+.event{background:linear-gradient(180deg,var(--pink-pale),#fbdcdc)}
+.ticket{margin-top:32px;background:var(--paper);border-radius:28px;padding:30px 22px}
+.ticket h3{font-weight:900;font-size:23px;line-height:1.45;text-align:center;color:var(--red)}
+.ticket dl{margin-top:20px}
+.ticket dl div{display:grid;grid-template-columns:5em 1fr;gap:10px;padding:12px 0;border-top:1px dashed var(--pink)}
+.ticket dt{font-weight:700;color:var(--sub)}
+.ticket .big{font-weight:900;font-size:19px;line-height:1.6}
+.ticket .btn{margin-top:22px;font-size:19px}
+.note{margin-top:18px;font-size:15px;line-height:1.75;color:var(--sub)}
+footer{padding:30px 22px;text-align:center;font-size:14px;color:var(--sub)}
+
+/* 下に固定のボタン(スマホ) */
+.fixed{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,249,241,.95);border-top:1px solid var(--pink);transition:transform .25s}
+.fixed .btn{padding:13px 16px;max-width:460px;margin:0 auto}
+.fixed.hide{transform:translateY(110%);visibility:hidden}
+
+@media(min-width:820px){
+  body{padding-bottom:0}
+  .fixed{display:none}
+  .hero{padding:72px 0 84px}
+  .hero .wrap{grid-template-columns:1.2fr 1fr;align-items:center}
+  .btns{flex-direction:row}
+  .hero .sample{width:390px;padding-left:76px}
+  .before{width:154px}
+  section{padding:84px 0}
+  .step{padding:34px 38px}
+  .more ul{grid-template-columns:1fr 1fr}
+  .ticket{padding:42px 50px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1><span class="nb">その年賀状、</span><br><em class="nb">AIで動かしました。</em></h1>
+      <p class="lead">いつもの写真を1枚選んで、AIの「MUSE」に言葉で頼むだけ。<br>あなたも、動く年賀状で<span class="nb">お返ししてみませんか？</span><br>お子さんが描いた絵も動かせます。</p>
+      <div class="btns">
+        <a class="btn main" href="#ready">作り方を見る</a>
+        <a class="btn sub" href="#event">1/23の勉強会を見る</a>
+      </div>
+    </div>
+
+    <figure class="sample">
+      <div class="card tall">
+        <video id="sample" src="sample.mp4" poster="sample.jpg" autoplay muted loop playsinline aria-label="着物姿の女性がほほえんでおじぎをし、梅の花びらが舞う、MUSEで作った年賀状の見本"></video>
+        <span class="temp">MUSEで作った見本</span>
+      </div>
+      <div class="before">
+        <img src="before.jpg" alt="元の写真。Tシャツ姿で、たこせんを持った自撮り" width="480" height="720">
+        <span>元の写真</span>
+      </div>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section class="ready" id="ready">
+  <div class="wrap narrow">
+    <h2>まずはMUSEの準備</h2>
+    <p class="sec-lead">MUSEは、Metaが作ったAIのアプリです。無料で始められます(有料の機能もあります)。</p>
+    <ol class="prep">
+      <li>下のボタンから、スマホにアプリを入れる</li>
+      <li>アプリを開いて、画面の案内にそってログインする</li>
+    </ol>
+    <div class="btns">
+      <a class="btn sub" href="https://apps.apple.com/jp/app/muse-from-meta/id6760173601">iPhoneの方はこちら</a>
+      <a class="btn sub" href="https://play.google.com/store/apps/details?gl=JP&amp;hl=ja&amp;id=com.facebook.aura">Androidの方はこちら</a>
+    </div>
+    <p class="note">お子さんと作るときも、MUSEの操作は大人の方がしてください。</p>
+  </div>
+</section>
+
+<section id="howto">
+  <div class="wrap narrow">
+    <h2><span class="nb">自分の写真で作る</span></h2>
+    <ol class="steps">
+      <li class="step">
+        <h3><span class="num">1</span>写真を1枚選ぶ</h3>
+        <p>1人で写っていて、顔が明るくはっきり見える写真だと、うまくいきやすいです。</p>
+        <p class="tip-title">2人以上で写っている写真を使うとき</p>
+        <p class="after">先に、自分だけの写真にしてもらいます。</p>
+        <div class="ask">
+          <blockquote id="ask0">この写真の、右側に写っている女性だけを切り出して、1人の写真にしてください。顔と表情は変えないでください。ほかの人の手や髪が残らないようにしてください。</blockquote>
+          <button class="copy" type="button" data-copy="ask0">この頼み方をコピー</button>
+        </div>
+        <p class="tip">「右側に写っている女性」の所は、「左から2番目の女性」のように、自分の位置に変えてください。できた1人の写真で、②に進みます。</p>
+      </li>
+      <li class="step">
+        <h3><span class="num">2</span>お正月らしい1枚にしてもらう</h3>
+        <p>写真をMUSEに送って、こう頼みます。</p>
+        <div class="ask">
+          <blockquote id="ask1">この写真を、お正月の年賀状にしてください。私の顔は変えずに、明るい色の着物姿にして、背景は梅の花と門松のある和室にしてください。</blockquote>
+          <button class="copy" type="button" data-copy="ask1">この頼み方をコピー</button>
+        </div>
+        <p class="tip">うまくいかないときは「背景をもう少し明るくして」「着物は落ち着いた赤にして」のように、直してほしい所を1つずつ伝えます。</p>
+      </li>
+      <li class="step">
+        <h3><span class="num">3</span>動かしてもらう</h3>
+        <p>気に入った画像ができたら、続けて頼みます。</p>
+        <div class="ask">
+          <blockquote id="ask2">この画像を、8秒くらいの縦長の動画にしてください。顔立ちと表情は元の画像に近いまま、小さくおじぎをしてください。梅の花びらがひらひら舞うようにしてください。音楽はお正月らしい曲にしてください。</blockquote>
+          <button class="copy" type="button" data-copy="ask2">この頼み方をコピー</button>
+        </div>
+        <p class="tip-title">きれいに仕上げるコツ</p>
+        <ul class="tips">
+          <li>動きは、おじぎや手を振るなど1つか2つに絞る</li>
+          <li>文字を入れるなら、「迎春」など短いあいさつにする</li>
+          <li>口を閉じた写真なら、「口は閉じたまま、歯は見せないで」も足す(違う笑い方をさせると、別人のような顔になることがあります)</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="kid" id="kids">
+  <div class="wrap narrow">
+    <h2><span class="nb">お子さんの羊の絵も、</span><span class="nb">動かせます</span></h2>
+    <p class="sec-lead">2027年は未年。お子さんが描いた羊が、ぴょんと跳ねる年賀状になります。</p>
+    <figure class="sample">
+      <div class="card wide">
+        <video id="sheep" src="sheep.mp4" poster="sheep.jpg" autoplay muted loop playsinline aria-label="クレヨンで描いたような羊がぴょんと跳ね、梅の花びらが舞う、MUSEで作った動画の見本"></video>
+        <span class="temp">MUSEで作った見本(絵は見本用)</span>
+      </div>
+    </figure>
+    <ol class="steps">
+      <li class="step">
+        <h3><span class="num">1</span>羊の絵を描いてもらう</h3>
+        <p>クレヨンでも色えんぴつでも大丈夫です。</p>
+      </li>
+      <li class="step">
+        <h3><span class="num">2</span>スマホで撮る</h3>
+        <p>明るい所で、真上から撮ります。お子さんの名前は写らないようにしてください。</p>
+      </li>
+      <li class="step">
+        <h3><span class="num">3</span>動かしてもらう</h3>
+        <p>撮った写真をMUSEに送って、こう頼みます。</p>
+        <div class="ask">
+          <blockquote id="ask3">これは子どもが描いた羊の絵です。絵の線や色は変えずに、羊がぴょんと跳ねて、梅の花びらがひらひら舞う、8秒くらいの動画にしてください。音楽はお正月らしい曲にしてください。</blockquote>
+          <button class="copy" type="button" data-copy="ask3">この頼み方をコピー</button>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="check">
+  <div class="wrap narrow">
+    <h2><span class="nb">送る前に、</span><span class="nb">ここだけ確認</span></h2>
+    <ul>
+      <li>顔や手が不自然になっていないか</li>
+      <li>文字を入れたときは、漢字が正しいか</li>
+      <li>ほかの人が写っているときは、本人に「使っていい？」と聞いたか</li>
+      <li>お子さんの写真は、家族や親しい人にだけ送る</li>
+    </ul>
+  </div>
+</section>
+
+<section class="more">
+  <div class="wrap narrow">
+    <h2>年賀状のほかにも</h2>
+    <p class="sec-lead">「AIって、こんなことを頼んでいいんだ」と思った方へ。<br>MUSEには、毎日の暮らしや仕事のことも頼めます。</p>
+    <ul>
+      <li>献立と買い物リストを考えてもらう</li>
+      <li>お礼の文章や投稿文の下書きを作ってもらう</li>
+      <li>調べものや予定の整理を手伝ってもらう</li>
+      <li>「あれどうしよう…」の相談相手になってもらう</li>
+    </ul>
+  </div>
+</section>
+
+<section class="event" id="event">
+  <div class="wrap narrow">
+    <h2><span class="nb">ひとりだと不安なママへ。</span><br><span class="nb">一緒に触ってみませんか？</span></h2>
+    <p class="sec-lead">AIが初めての方のための勉強会です。聞くだけではなく、その場でスマホを触りながら覚えられます。</p>
+    <p class="sec-lead">子連れOK。泣いても、動き回っても、途中で出入りしても大丈夫です。</p>
+    <div class="ticket">
+      <h3><span class="nb">ママのための</span><span class="nb">MUSE勉強会</span></h3>
+      <dl>
+        <div><dt>日時</dt><dd class="big"><span class="nb">2027年1月23日(土)</span><br><span class="nb">14:00〜16:00</span></dd></div>
+        <div><dt>場所</dt><dd>クル南森町<br>南森町駅から徒歩1分</dd></div>
+        <div><dt>参加費</dt><dd>2,000円(事前決済)<br>お子さんは無料</dd></div>
+        <div><dt>定員</dt><dd>20名<br>お子さんは含みません</dd></div>
+        <div><dt>持ち物</dt><dd>スマホ、またはパソコン</dd></div>
+        <div><dt>講師</dt><dd>深水愛子先生<br>4児ママ／元看護師・<span class="nb">子ども支援活動家</span></dd></div>
+        <div><dt>主催</dt><dd>徳山由紀・深水愛子</dd></div>
+      </dl>
+      <a class="btn main" id="apply" href="https://ai-na.co.jp/events/e/257dfe617476">勉強会に申し込む</a>
+      <p class="note">当日学ぶのは、献立や下書き、予定の整理など、毎日に役立つ使い方です。最後に、協賛のAiNAの案内があります。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>ママのためのMUSE勉強会 ご案内ページ</footer>
+
+<div class="fixed" id="fixed"><a class="btn main" href="#event">1/23 ママのための勉強会を見る</a></div>
+
+<script>
+document.querySelectorAll('.copy').forEach(function(b){
+  var label=b.textContent;
+  b.addEventListener('click',function(){
+    var el=document.getElementById(b.dataset.copy),t=el.textContent;
+    function done(m){b.textContent=m;setTimeout(function(){b.textContent=label},2200)}
+    function old(){
+      var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';
+      document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}
+      a.remove();
+      if(ok){done('コピーしました')}else{getSelection().selectAllChildren(el);done('文を長押しでコピーしてください')}
+    }
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(function(){done('コピーしました')},old)}else{old()}
+  });
+});
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){document.querySelectorAll('video').forEach(function(v){v.autoplay=false;v.pause();v.controls=true})}
+if('IntersectionObserver' in window){
+  new IntersectionObserver(function(e){document.getElementById('fixed').classList.toggle('hide',e[0].isIntersecting)}).observe(document.getElementById('event'));
+}
+</script>
+</body>
+</html>
